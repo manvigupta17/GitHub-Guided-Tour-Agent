@@ -27,7 +27,7 @@ An AI-powered Python application that analyzes a GitHub repository and generates
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/manvigupta17/GitHub-Guided-Tour-Agent.git
 cd GitHub-Guided-Tour-Agent
 ```
 ### 2. Create virtual environment
@@ -37,7 +37,7 @@ python -m venv .venv
 ```
 ### 3. Install dependencies
 ```bash
-python -m pip install PyGithub google-genai
+python -m pip install -r requirements.txt
 ```
 ### 4. Set environment variables
 ```bash
